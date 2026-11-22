@@ -1,0 +1,153 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {margin: 0;
+            background-image: url('img/leaf.gif');
+            background-color:lightgray;
+            background-blend-mode:color-dodge;
+            background-position: center center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        h1 {
+            position: relative;
+            text-align: center;
+            padding-right: 175px;
+            
+        }
+        
+        #box {
+            position:relative;
+            width: 350px;
+            height: auto;
+            border: 3px solid black;
+            margin: auto;
+            padding: 30px 20px;
+            margin-bottom: 50px;
+        }
+
+        #special {
+            color: blue;
+            font-size: large;
+        
+        }
+
+        #special2 {
+            color:black;
+            border: 2px solid black;
+            overflow: hidden;
+            width: 0;
+            height: 0;
+            opacity: 0;
+            transition: width 1s ease, height 0.8s ease, opacity 2s ease;
+        }
+
+        #special:hover #special2{
+            width: 200px;
+            height: 100px;
+            opacity: 1;
+            
+        }
+
+        .fixed {
+            position: fixed;
+            bottom: 0;
+            left: 50%;
+            margin-left: -200px;
+            font-size:medium;
+        }
+
+        #containthree {
+            position: absolute;
+            top: 0;
+            left:50%;
+            margin-top: 5px;
+            margin-left: -10px;
+            border: 0;
+            height: 35px;
+            width: 35px;
+        }
+
+        #c {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: #ffffff;
+            z-index: 9999;
+            display: block;
+            opacity: 1;
+            transition: opacity 5s ease-in;
+        }
+
+        #c.fade-out {
+            opacity: 0;
+        }
+
+</style>
+</head>
+<body>
+    <canvas id="c"></canvas>
+    <h1>augustus</h1><div id="containthree"></div>
+    <div id="box">
+        <b>noun</b><span> (ɔːˈɡʌstəs)</span><br><i>professional larper </i> <small>("bro ur such an augustus")</small>
+
+        <br>
+        <h3>Pursuing Cybersecurity and some other niches</h3>
+        <details><summary>About me</summary>
+            <p>Just a hobbyist</p>
+            <p>I enjoy coding, pentesting, 3D animating and gaming. I love cats, mild rains, and learning about niches</p>
+            <p>I'm not extroverted so I mainly just prefer silent areas and being alone, but I do like conversations so feel free to talk to me</p>
+            <p>Bear with me if you ever decide to talk to me because I have a hard time listening and mishear 10% of the words said</p>
+            <p>My interests are: SML, SMLWiki, ROBLOX, Linux, Jeffy Infinite Irida</p><br>
+            <p>INTP <small>(if anyone even cares)</small></p>
+        </details>
+        <br>
+        <details><summary>Q&A</summary>
+            <li>Is this website vibecoded?</li>
+            <b>no</b>
+            <br>
+            <br>
+            <li>Would you rather have 2 dollars or 1 dollar?</li>
+            <b>what</b>
+            <br>
+            <li>Your question here</li>
+            <b>my answer here</b>
+            <br>
+        </details>
+        <br>
+        <span id="special">What am I</spans>
+        <div id="special2">
+            <li>Sex: Male</li>
+            <li>Age: 17</li>
+            <li>Nationality: 🇲🇲</li>
+            <li>Birthday: December 30</li>
+        </div>
+    </div>
+    <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three/examples/jsm/"
+    }
+  }
+</script>
+    <script type="module" src="main.js"></script>
+    
+    <div class="fixed">obligatory links: <a href="https://www.roblox.com/users/893108997/profile">Roblox</a> <a href="discord.txt">Discord</a> <a href="https://steamcommunity.com/id/explanationinthecomment/">Steam</a> <a href="https://www.youtube.com/@auguster1">Youtube</a></p> 
+</body>
+<script>
+    setTimeout(() => {
+        document.getElementById('c').classList.add('fade-out');
+        setTimeout(()=> {
+            document.getElementById('c').remove()
+        },5000)
+    }, 100);
+</script>
+
+</html>
