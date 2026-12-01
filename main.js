@@ -1,4 +1,6 @@
 import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
 const textureLoader = new THREE.TextureLoader();
 
 const container = document.getElementById('containthree');
@@ -11,6 +13,10 @@ renderer.setClearColor(0xFFFFFF);
 renderer.setSize( container.clientWidth, container.clientHeight );
 renderer.setAnimationLoop( animate );
 container.appendChild( renderer.domElement );
+
+const controls = new OrbitControls( camera, renderer.domElement );
+controls.enableZoom = false;
+controls.update();
 
 const geometry = new THREE.PlaneGeometry(5,5);
 const material = new THREE.MeshBasicMaterial( {
@@ -27,6 +33,7 @@ function animate( time ) {
 
   cube.rotation.y = time / 1000;
 
+    controls.update();
   renderer.render( scene, camera );
 
 }
