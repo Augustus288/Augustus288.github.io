@@ -84,8 +84,7 @@
             c.classList.add('fade-out');
         };
     }
-    const enter=document.getElementById("enter");
-    enter.addEventListener("click",()=>{requestAnimationFrame(runGlow);enter.classList.add('fade-out');document.body.classList.add('fade-out')});
+    document.body.addEventListener("click",()=>{requestAnimationFrame(runGlow);enter.classList.add('fade-out');document.body.classList.add('fade-out')});
     enter.addEventListener('transitionend', () => {enter.remove();});
     c.addEventListener('transitionend', () => {c.remove();window.location.href = "about.html";});
 
